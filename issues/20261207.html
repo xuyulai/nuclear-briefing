@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>核领域情报简报 · 2026年12月7日</title><meta name="description" content="防护材料 ：本期没有特别重大的新文献，补录 4 篇高分子/纳米无铅屏蔽研究，包括钨-铋屏蔽片在支气管镜体模中的实测、PMMA 多功能屏蔽和辐照改性 PE/MgFe₂O₄">
+<style>
+:root{--bg-paper:#FAF8F5;--bg-card:#FFFFFF;--bg-subtle:#F3EFE8;--border-hairline:#E6E0D6;--border-strong:#D3CBBF;
+--ink-primary:#1C1B1A;--ink-secondary:#5C5852;--ink-muted:#868077;
+--accent-vermilion:#C2412D;--accent-vermilion-soft:rgba(194,65,45,.08);--accent-slate:#2B5B84;--accent-slate-soft:rgba(43,91,132,.08);
+--accent-sage:#2E6F56;--accent-sage-soft:rgba(46,111,86,.09);--accent-amber:#B7791F;--accent-amber-soft:rgba(183,121,31,.1);
+--font-serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",Georgia,serif;
+--font-sans:"PingFang SC","Inter",-apple-system,BlinkMacSystemFont,"Helvetica Neue","Microsoft YaHei",sans-serif;
+--font-mono:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+--body-size:1.03125rem;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--shadow-card:0 2px 12px rgba(28,27,26,.035);--shadow-pop:0 14px 36px rgba(28,27,26,.14)}
+body.font-sm{--body-size:.9375rem}body.font-lg{--body-size:1.15625rem}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg-paper);color:var(--ink-primary);font-family:var(--font-sans);-webkit-font-smoothing:antialiased;line-height:1.65}
+a{color:inherit;text-decoration:none}button{font-family:var(--font-sans);cursor:pointer}
+code{font-family:var(--font-mono);font-size:.86em;background:var(--bg-subtle);padding:1px 5px;border-radius:3px}
+.progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:1100;pointer-events:none}
+.progress>div{height:100%;width:0;background:var(--accent-vermilion);transition:width .08s linear}
+.sticky-bar{position:sticky;top:0;z-index:950;background:rgba(250,248,245,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border-hairline);padding:10px 0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.sticky-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--font-serif);font-weight:700;font-size:1.02rem;letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent-vermilion)}
+.nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.nav a{padding:6px 12px;border-radius:var(--radius-sm);font-size:.86rem;font-weight:500;color:var(--ink-secondary);white-space:nowrap;transition:all .16s}
+.nav a:hover,.nav a.active{color:var(--accent-vermilion);background:var(--accent-vermilion-soft);font-weight:600}
+.nav a.disabled{opacity:.35;pointer-events:none}
+.segmented{display:inline-flex;background:var(--bg-subtle);padding:3px;border-radius:var(--radius-md);border:1px solid var(--border-hairline)}
+.seg-btn{border:none;background:transparent;color:var(--ink-secondary);font-size:.78rem;font-weight:500;padding:5px 10px;border-radius:5px}
+.seg-btn.active{background:var(--bg-card);color:var(--accent-vermilion);font-weight:600;box-shadow:0 1px 3px rgba(28,27,26,.08)}
+.hero{padding:56px 0 34px;border-bottom:1px solid var(--border-hairline)}
+.eyebrow{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-vermilion);margin-bottom:14px}
+.hero h1{font-family:var(--font-serif);font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.22;margin:0 0 14px;font-weight:700;letter-spacing:.01em}
+.hero .sub{color:var(--ink-secondary);font-size:1rem;max-width:820px;margin:0 0 6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stat{background:var(--bg-card);border:1px solid var(--border-hairline);border-radius:var(--radius-md);padding:10px 16px;box-shadow:var(--shadow-card)}
+.stat b{display:block;font-family:var(--font-serif);font-size:1.4rem;line-height:1.2}
+.stat span{font-size:.78rem;color:var(--ink-muted)}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:44px;padding-top:36px;padding-bottom:80px}
+.toc{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;font-size:.86rem}
+.toc h4{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;color:var(--ink-muted);margin:0 0 10px;text-transform:uppercase}
+.toc a{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-left:2px solid var(--border-hairline);color:var(--ink-secondary)}
+.toc a:hover,.toc a.active{color:var(--accent-vermilion);border-left-color:var(--accent-vermilion);background:var(--accent-vermilion-soft)}
+.toc a em{font-style:normal;font-family:var(--font-mono);font-size:.74rem;color:var(--ink-muted)}
+section.block{margin-bottom:46px}
+.sec-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink-primary);padding-bottom:10px;margin-bottom:20px}
+.sec-head h2{font-family:var(--font-serif);font-size:1.5rem;margin:0;font-weight:700}
+.sec-head .count{font-family:var(--font-mono);font-size:.78rem;color:var(--ink-muted)}
+.sec-note{color:var(--ink-secondary);font-size:.92rem;background:var(--bg-subtle);border-radius:var(--radius-md);padding:12px 16px;margin-bottom:16px}
+.hl{background:var(--bg-card);border:1px solid var(--border-hairline);border-left:4px solid var(--accent-vermilion);border-radius:var(--radius-lg);padding:22px 26px;box-shadow:var(--shadow-card)}
+.hl ol{margin:0;padding-left:1.3em}.hl li{margin:0 0 10px;font-size:var(--body-size)}.hl li:last-child{margin:0}
+.card{background:var(--bg-card);border:1px solid var(--border-hairline);border-radius:var(--radius-lg);padding:22px 26px;margin-bottom:18px;box-shadow:var(--shadow-card);transition:border-color .16s}
+.card:hover{border-color:var(--border-strong)}
+.card .num{font-family:var(--font-mono);font-size:.74rem;color:var(--ink-muted)}
+.card h3{font-family:var(--font-serif);font-size:1.18rem;line-height:1.45;margin:4px 0 12px;font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tag{font-size:.74rem;padding:2px 9px;border-radius:999px;border:1px solid transparent;font-weight:500;line-height:1.7}
+.tag.t-lit{color:var(--accent-slate);background:var(--accent-slate-soft);border-color:rgba(43,91,132,.18)}
+.tag.t-evt{color:var(--accent-vermilion);background:var(--accent-vermilion-soft);border-color:rgba(194,65,45,.18)}
+.tag.t-case{color:var(--accent-amber);background:var(--accent-amber-soft);border-color:rgba(183,121,31,.2)}
+.tag.t-upd{color:#fff;background:var(--accent-sage)}
+.tag.t-src{color:var(--ink-secondary);background:var(--bg-subtle);border-color:var(--border-hairline)}
+.tag.t-date{color:var(--accent-sage);background:var(--accent-sage-soft);font-family:var(--font-mono)}
+.field{margin:0 0 12px;font-size:var(--body-size)}
+.field .lbl{display:inline-block;font-size:.76rem;font-weight:600;letter-spacing:.04em;padding:1px 8px;border-radius:var(--radius-sm);margin-right:8px;vertical-align:1px}
+.f-detail .lbl{background:var(--bg-subtle);color:var(--ink-secondary)}
+.f-why{border-left:2px solid var(--accent-vermilion);padding-left:12px}.f-why .lbl{background:var(--accent-vermilion-soft);color:var(--accent-vermilion)}
+.f-trend{border-left:2px solid var(--accent-slate);padding-left:12px}.f-trend .lbl{background:var(--accent-slate-soft);color:var(--accent-slate)}
+.f-link{font-size:.86rem;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--border-hairline);word-break:break-all}
+.f-link .lbl{background:var(--accent-sage-soft);color:var(--accent-sage)}
+.src-link{color:var(--accent-slate);border-bottom:1px solid rgba(43,91,132,.3)}.src-link:hover{color:var(--accent-vermilion);border-color:var(--accent-vermilion)}
+.track ul{margin:0;padding-left:1.2em}.track li{margin-bottom:12px;font-size:var(--body-size)}
+.foot{border-top:1px solid var(--border-hairline);padding:26px 0 46px;color:var(--ink-muted);font-size:.82rem}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:30px}
+.pager a{flex:1;background:var(--bg-card);border:1px solid var(--border-hairline);border-radius:var(--radius-md);padding:14px 18px;font-size:.9rem}
+.pager a:hover{border-color:var(--accent-vermilion);color:var(--accent-vermilion)}
+.pager a.next{text-align:right}.pager small{display:block;color:var(--ink-muted);font-size:.74rem}
+/* index */
+.search-wrap{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.search-wrap input{flex:1 1 320px;font:inherit;font-size:1rem;padding:12px 16px;border:1px solid var(--border-strong);border-radius:var(--radius-md);background:var(--bg-card);color:var(--ink-primary);outline:none}
+.search-wrap select:focus{outline:none;border-color:var(--accent-vermilion);box-shadow:0 0 0 3px var(--accent-vermilion-soft)}
+.search-wrap input:focus{border-color:var(--accent-vermilion);box-shadow:0 0 0 3px var(--accent-vermilion-soft)}
+.search-wrap select{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235C5852' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:12px 8px;min-width:140px;cursor:pointer;font:inherit;font-size:.92rem;padding:12px 40px 12px 14px;border:1px solid var(--border-strong);border-radius:var(--radius-md);background-color:var(--bg-card);color:var(--ink-primary)}
+.month h2{font-family:var(--font-serif);font-size:1.25rem;margin:34px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--border-hairline)}
+.issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.issue{display:block;background:var(--bg-card);border:1px solid var(--border-hairline);border-radius:var(--radius-lg);padding:20px 22px;box-shadow:var(--shadow-card);transition:all .16s}
+.issue:hover{border-color:var(--accent-vermilion);transform:translateY(-2px);box-shadow:var(--shadow-pop)}
+.issue .d{font-family:var(--font-serif);font-size:1.35rem;font-weight:700}
+.issue .w{font-size:.8rem;color:var(--ink-muted);margin-left:6px}
+.issue .meta{font-size:.78rem;color:var(--ink-muted);margin:4px 0 12px;font-family:var(--font-mono)}
+.issue ul{margin:0;padding-left:1.1em;font-size:.88rem;color:var(--ink-secondary)}.issue li{margin-bottom:5px}
+.issue .latest{float:right;font-size:.7rem;background:var(--accent-vermilion);color:#fff;padding:1px 8px;border-radius:999px}
+.results{margin-top:18px}
+.res{display:block;background:var(--bg-card);border:1px solid var(--border-hairline);border-radius:var(--radius-md);padding:12px 16px;margin-bottom:10px}
+.res:hover{border-color:var(--accent-vermilion)}
+.res .t{font-family:var(--font-serif);font-weight:700}
+.res .m{font-size:.78rem;color:var(--ink-muted);margin-top:3px}
+mark{background:rgba(194,65,45,.16);color:inherit;padding:0 1px;border-radius:2px}
+.empty{color:var(--ink-muted);padding:20px 0}
+/* ---- responsive: large desktop / laptop / tablet / phone ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,svg,video{max-width:100%;height:auto}
+.foot .copy{display:block;margin-top:4px;font-size:.78rem}
+.foot .ver{display:block;margin-top:6px;font-family:var(--font-mono);font-size:.74rem;letter-spacing:.04em}
+@media (min-width:1440px){.container{max-width:1280px}.layout{grid-template-columns:260px minmax(0,1fr)}}
+@media (max-width:1180px){.layout{grid-template-columns:210px minmax(0,1fr);gap:30px}}
+@media (max-width:960px){
+ .layout{grid-template-columns:1fr;gap:18px;padding-top:22px;padding-bottom:60px}
+ .toc{position:static;max-height:none;display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 0 8px;margin:0 -4px}
+ .toc::-webkit-scrollbar{display:none}
+ .toc h4{display:none}
+ .toc a{flex:0 0 auto;border:1px solid var(--border-hairline);border-radius:999px;background:var(--bg-card);padding:6px 12px;white-space:nowrap;font-size:.84rem}
+ .toc a:hover,.toc a.active{border-color:var(--accent-vermilion)}
+ .hero{padding:38px 0 26px}
+ .issues{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+}
+@media (max-width:640px){
+ html{scroll-padding-top:104px}
+ .container{padding:0 max(14px,env(safe-area-inset-left)) 0 max(14px,env(safe-area-inset-right))}
+ .sticky-bar{padding:8px 0}
+ .sticky-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}
+ .brand{font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .nav{grid-column:1/-1;grid-row:2;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:4px;margin:0 -4px}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a{padding:6px 10px;font-size:.82rem}
+ .segmented{grid-column:2;grid-row:1;padding:2px}
+ .seg-btn{padding:4px 9px}
+ .hero{padding:26px 0 20px}
+ .eyebrow{font-size:.68rem;letter-spacing:.1em;margin-bottom:10px}
+ .hero h1{font-size:clamp(1.45rem,6.4vw,1.9rem)}
+ .hero .sub{font-size:.92rem}
+ .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+ .stat{padding:8px 12px}.stat b{font-size:1.15rem;word-break:break-all}
+ .search-wrap{margin-top:18px;gap:8px}
+ .search-wrap input{flex:1 1 100%;font-size:16px;padding:11px 14px}
+ .search-wrap select{flex:1 1 100%;font-size:16px;padding:11px 40px 11px 14px}
+ .sec-head{flex-wrap:wrap;gap:4px 10px}.sec-head h2{font-size:1.25rem}
+ section.block{margin-bottom:34px}
+ .card,.hl{padding:16px 16px;border-radius:10px}
+ .card h3{font-size:1.06rem}
+ .field.f-why,.field.f-trend{padding-left:10px}
+ .issue{padding:16px 16px}.issue .d{font-size:1.2rem}
+ .month h2{font-size:1.1rem;margin:26px 0 12px}
+ .pager{flex-direction:column}.pager a.next{text-align:left}
+ .foot{padding:22px 0 calc(34px + env(safe-area-inset-bottom))}
+}
+@media (max-width:380px){
+ .container{padding:0 12px}
+ .brand{font-size:.88rem}
+ .card,.hl,.issue{padding:14px 13px}
+ .hl ol{padding-left:1.1em}
+ .tag{font-size:.7rem;padding:1px 7px}
+ .field .lbl{display:block;width:max-content;margin:0 0 4px}
+ .stat b{font-size:1.02rem}
+}
+@media (hover:none){.issue:hover{transform:none;box-shadow:var(--shadow-card)}.card:hover{border-color:var(--border-hairline)}}
+@media (pointer:coarse){.nav a,.seg-btn{min-height:34px;display:inline-flex;align-items:center}}
+@media print{.sticky-bar,.progress,.toc,.pager{display:none}.layout{display:block}.card{break-inside:avoid;box-shadow:none}}
+</style></head>
+<body><div class="progress"><div></div></div>
+<div class="sticky-bar"><div class="container sticky-inner">
+<a class="brand" href="../index.html"><span class="dot"></span>核领域情报简报</a>
+<nav class="nav"><a href="../index.html">全部期次</a><a href="20261205.html">← 上一期</a><a href="20261208.html">下一期 →</a></nav><div class="segmented" aria-label="字号"><button class="seg-btn" data-f="sm">小</button><button class="seg-btn" data-f="md">中</button><button class="seg-btn" data-f="lg">大</button></div></div></div>
+<header class="hero"><div class="container"><div class="eyebrow">Nuclear &amp; Radiation Intelligence · 20261207</div>
+<h1>核领域情报简报<br>2026年12月7日（周一）</h1><p class="sub">核应急 · 核安全 · 核电 · 核医学 · 辐射防护材料 · MOF/COF · CBRNE · 高分子 · 防护膜 · AI+材料</p><p class="sub"><strong>2026-12-07（周一）</strong>｜共 16 条｜补录自当日推送版 HTML</p>
+<div class="stats"><div class="stat"><b>16</b><span>本期条目</span></div><div class="stat"><b>5</b><span>领域分节</span></div><div class="stat"><b>4</b><span>今日要点</span></div></div></div></header>
+<div class="container layout"><aside class="toc"><h4>本期目录</h4><a href="#hl"><span>今日要点</span></a><a href="#s1"><span>电离辐射防护材料（重点）</span><em>4</em></a><a href="#s2"><span>辐射防护</span><em>1</em></a><a href="#s3"><span>AI 与材料科学</span><em>1</em></a><a href="#s4"><span>核安全与核应急</span><em>4</em></a><a href="#s5"><span>核电</span><em>6</em></a><a href="#track"><span>持续跟踪</span></a></aside><main>
+<section class="block" id="hl"><div class="sec-head"><h2>今日要点</h2></div><div class="hl"><ol><li>防护材料 ：本期没有特别重大的新文献，补录 4 篇高分子/纳米无铅屏蔽研究，包括钨-铋屏蔽片在支气管镜体模中的实测、PMMA 多功能屏蔽和辐照改性 PE/MgFe₂O₄</li><li>辐射防护监管 ：NRC 撤回 Schedule B 豁免量修订，但确认应急培训用源的豁免 12 月 21 日生效</li><li>核安全 ：第九次局部停火后，扎波罗热核电站恢复外电；IAEA 批准美-沙特保障协定；NRC 撤回 AP1000 认证续期的直接最终规则</li><li>核电/聚变 ：三澳 2 号首次临界；欧盟发布首个聚变战略（2034 年目标），会带动中子屏蔽与阻氚材料的需求</li></ol></div></section>
+<section class="block" id="s1"><div class="sec-head"><h2>电离辐射防护材料（重点）</h2><span class="count">4 条</span></div><article class="card" id="s1-1"><div class="num">01·01</div><h3>钨-铋屏蔽片用于透视引导支气管镜：体模研究</h3><div class="tags"><span class="tag t-lit">文献（同行评议，J Thorac Dis 等，PMC 收录）</span><span class="tag t-date">2026-02-26（补录）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>在透视引导支气管镜的体模实验中，评估把钨-铋无铅屏蔽片铺在患者身上以减少术者散射剂量的效果。属于“无铅柔性片材进入临床辅助防护”的实测研究。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>无铅柔性屏蔽片的价值在于贴近散射源、轻便、可一次性或可清洁使用；体模数据为介入科室配置提供依据。</p><p class="field f-trend"><span class="lbl">发展动向</span>下一步需要真实手术剂量计数据和不同角度/管电压下的对照；与铅围裙叠加的综合减量效果值得跟踪。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12972803/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC12972803/</a></p></article><article class="card" id="s1-2"><div class="num">01·02</div><h3>PMMA/TBAI/Mg₁₋ₓZnₓAl₂O₄ 纳米复合材料：通过 Zn²⁺ 取代调控光学、介电与屏蔽性能</h3><div class="tags"><span class="tag t-lit">文献（同行评议，Chemical Papers，Springer）</span><span class="tag t-date">2026-08-08（补录）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>以 PMMA 为基体、引入碘化四丁铵与 Zn 掺杂镁铝尖晶石纳米填料，系统考察 Zn²⁺ 取代比例对光学、介电与辐射屏蔽参数的影响。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>代表“多功能透明/介电 + 屏蔽”路线：低 Z 尖晶石本身屏蔽能力有限，但可与光学器件、观察窗一体化。</p><p class="field f-trend"><span class="lbl">发展动向</span>这类体系屏蔽性能通常仅适合低能 X 射线；后续应关注与高 Z 填料复配及实测衰减数据。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://link.springer.com/article/10.1007/s11696-026-05413-0" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/s11696-026-05413-0</a></p></article><article class="card" id="s1-3"><div class="num">01·03</div><h3>PMMA/LiTFSI/In 掺杂 ZnWO₄：辐射衰减与荧光双功能纳米复合材料</h3><div class="tags"><span class="tag t-lit">文献（同行评议，J Mater Eng Perform，Springer）</span><span class="tag t-date">2026-02-27（补录）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>在 PMMA/LiTFSI 体系中加入 In 掺杂钨酸锌，兼顾辐射衰减与荧光发光，面向光电与屏蔽两用。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>钨酸盐填料兼具较高 Z 与闪烁/发光特性，“屏蔽 + 可视化指示”是可穿戴防护的一个思路。</p><p class="field f-trend"><span class="lbl">发展动向</span>待确认：其屏蔽数据以计算为主还是实测为主；可跟踪是否进入剂量指示型防护材料研究。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://link.springer.com/article/10.1007/s11665-026-13534-6" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/s11665-026-13534-6</a></p></article><article class="card" id="s1-4"><div class="num">01·04</div><h3>纳米镁铁氧体 + γ辐照改性聚乙烯：表面形貌、力学、热学与屏蔽性能</h3><div class="tags"><span class="tag t-lit">文献（同行评议，Chinese J Polym Sci，Springer）</span><span class="tag t-date">2026-04-16（补录）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>采用熔融共混制备 LDPE/MgFe₂O₄ 纳米复合材料，并用γ辐照进一步改性，考察形貌、力学、热性能与辐射衰减。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>把“辐照交联改性”与“无铅纳米填料”结合，是高分子屏蔽材料工艺优化的常见方向，与用户关注的高分子制备改性高度相关。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注辐照剂量对填料-基体界面和长期老化性能的影响。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://link.springer.com/article/10.1007/s10118-026-3613-x" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/s10118-026-3613-x</a></p></article></section><section class="block" id="s2"><div class="sec-head"><h2>辐射防护</h2><span class="count">1 条</span></div><article class="card" id="s2-1"><div class="num">02·01</div><h3>NRC 撤回 Schedule B 豁免量修订，确认 DOE 承包商场外培训豁免 12 月 21 日生效</h3><div class="tags"><span class="tag t-evt">事件（监管，Federal Register 91 FR 79470）</span><span class="tag t-date">2026-12-04</span></div><p class="field f-detail"><span class="lbl">内容详述</span>NRC 收到 860 条公众意见后，认定反对修改 10 CFR 30.71 Schedule B 豁免量的意见属“重大不利意见”，撤回相关条款；同时确认 DOE/NRC 主承包商及分包商为执法、应急人员开展临时场外放射源培训的许可豁免（10 CFR 30.12、40.11、70.11）于 12 月 21 日生效。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>直接涉及放射源豁免管理与应急培训实践：应急培训用源无需逐案申请豁免，但小量副产品物质的豁免放宽被叫停。</p><p class="field f-trend"><span class="lbl">发展动向</span>NRC 可能另行提出 Schedule B 修订；应急培训机构需按合同落实泄漏检测与安保程序。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://casrai.org/news/nrc-confirms-doe-contractor-exemption-withdraws-schedule-b-rule-2026" target="_blank" rel="noopener">https://casrai.org/news/nrc-confirms-doe-contractor-exemption-withdraws-schedule-b-rule-2026</a></p></article></section><section class="block" id="s3"><div class="sec-head"><h2>AI 与材料科学</h2><span class="count">1 条</span></div><article class="card" id="s3-1"><div class="num">03·01</div><h3>AI 加速星际航天器屏蔽材料发现：h-BN 与 B₄C 被筛为“力学防护+中子屏蔽”双功能材料</h3><div class="tags"><span class="tag t-lit">文献（预印本，arXiv 2604.00571）</span><span class="tag t-date">2026-04-01（补录）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>通过 AI 辅助筛选，作者将六方氮化硼与碳化硼列为兼具力学防护与中子屏蔽能力的候选，并提出石墨烯/h-BN/聚合物层状异质结构，估计比原铍方案减重约 47%。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>展示 AI 筛选在多目标屏蔽设计中的作用，结论与硼基中子屏蔽的主流认知一致。</p><p class="field f-trend"><span class="lbl">发展动向</span>预印本，减重估计基于模型，需实验验证；可与此前推送的 STAR-XPC 等 AI 屏蔽预测工具对照看。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://arxiv.org/abs/2604.00571" target="_blank" rel="noopener">https://arxiv.org/abs/2604.00571</a></p></article></section><section class="block" id="s4"><div class="sec-head"><h2>核安全与核应急</h2><span class="count">4 条</span></div><article class="card" id="s4-1"><div class="num">04·01</div><h3>【进展更新】第九次局部停火生效，扎波罗热核电站恢复外部供电</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-05</span></div><p class="field f-detail"><span class="lbl">内容详述</span>IAEA 斡旋的第九次局部停火于 12 月 5 日生效，抢修完成后电站经备用 330 kV Ferosplavna-1 线路于当地时间 20:22 重新接入电网，结束自 11 月 25 日起约 10 天依赖应急柴油发电机的状态。区别于此前推送：停火已实际执行、外电已恢复。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>外电丧失是该站最主要的安全风险；本次恢复仍只靠单一备用线路，冗余极低。</p><p class="field f-trend"><span class="lbl">发展动向</span>IAEA 称安排仍脆弱，正协商受监督的柴油补给；主线路修复情况待跟踪。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://www.aa.com.tr/en/russia-ukraine-war/zaporizhzhia-nuclear-plant-reconnected-to-power-grid-after-localized-ceasefire-iaea/4148847" target="_blank" rel="noopener">https://www.aa.com.tr/en/russia-ukraine-war/zaporizhzhia-nuclear-plant-reconnected-to-power-grid-after-localized-ceasefire-iaea/4148847</a></p></article><article class="card" id="s4-2"><div class="num">04·02</div><h3>IAEA 理事会批准美-沙特保障协定</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-02</span></div><p class="field f-detail"><span class="lbl">内容详述</span>IAEA 理事会批准美国与沙特之间的保障协定，为实施双边民用核合作协定铺路。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>沙特核计划的保障与核查安排是中东防扩散焦点。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注是否附带附加议定书及浓缩问题的后续谈判。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://www.armscontrol.org/act/2026-12/news/iaea-board-backs-us-saudi-safeguards-agreement" target="_blank" rel="noopener">https://www.armscontrol.org/act/2026-12/news/iaea-board-backs-us-saudi-safeguards-agreement</a></p></article><article class="card" id="s4-3"><div class="num">04·03</div><h3>格罗西为任命受乌制裁的俄方官员任副总干事辩护</h3><div class="tags"><span class="tag t-upd">事件（进展更新）</span><span class="tag t-date">2026-12-03</span></div><p class="field f-detail"><span class="lbl">内容详述</span>IAEA 总干事称任命 Rostekhnadzor 副负责人 Ferapontov 出任副总干事兼核能部主任属常规人事，不代表政策倾向；乌克兰、欧盟及环保组织继续反对。区别于此前推送：新增总干事公开表态。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>涉及 IAEA 公信力与对俄核能合作的立场。</p><p class="field f-trend"><span class="lbl">发展动向</span>可能在下次理事会上继续发酵。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://bellona.org/news/nuclear-issues/2026-12-iaea-defends-appointment-of-sanctioned-russian-official-despite-ukrainian-and-eu-outcry" target="_blank" rel="noopener">https://bellona.org/news/nuclear-issues/2026-12-iaea-defends-appointment-of-sanctioned-russian-official-despite-ukrainian-and-eu-outcry</a></p></article><article class="card" id="s4-4"><div class="num">04·04</div><h3>NRC 撤回 AP1000 设计认证续期直接最终规则</h3><div class="tags"><span class="tag t-evt">事件（监管）</span><span class="tag t-date">2026-12-04</span></div><p class="field f-detail"><span class="lbl">内容详述</span>NRC 撤回原拟将西屋 AP1000 标准设计认证续期 40 年并纳入 DCD 第 20 版的直接最终规则（待确认原因，可能因收到不利意见转为常规程序）。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>AP1000 是美国新建大堆的主力堆型，认证续期进度影响后续项目许可。</p><p class="field f-trend"><span class="lbl">发展动向</span>预计转入常规提议-最终规则流程；跟踪 NRC 正式公告。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://casrai.org/news/nrc-withdraws-ap1000-design-certification-renewal-direct-final-rule-2026" target="_blank" rel="noopener">https://casrai.org/news/nrc-withdraws-ap1000-design-certification-renewal-direct-final-rule-2026</a></p></article></section><section class="block" id="s5"><div class="sec-head"><h2>核电</h2><span class="count">6 条</span></div><article class="card" id="s5-1"><div class="num">05·01</div><h3>三澳 2 号机组（华龙一号）首次临界</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-02</span></div><p class="field f-detail"><span class="lbl">内容详述</span>中广核宣布浙江三澳核电 2 号机组于 12 月 2 日 13:35 实现首次临界，计划 2027 年供电。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>华龙一号批量化建设持续推进。</p><p class="field f-trend"><span class="lbl">发展动向</span>下一步为并网与商运。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality" target="_blank" rel="noopener">https://world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality</a></p></article><article class="card" id="s5-2"><div class="num">05·02</div><h3>欧盟发布首个聚变能源战略，目标 2034 年前具备商用部署条件</h3><div class="tags"><span class="tag t-evt">事件（政策）</span><span class="tag t-date">2026-12-02</span></div><p class="field f-detail"><span class="lbl">内容详述</span>欧盟委员会发布《欧洲聚变领导力战略》，提出到 2034 年为首批商用聚变电站建设创造条件。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>聚变装置对中子屏蔽、阻氚与耐辐照材料有大量需求，与防护材料方向直接相关。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注配套资金、监管框架（是否不按裂变监管）及 EIC 挑战项目。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599" target="_blank" rel="noopener">https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599</a></p></article><article class="card" id="s5-3"><div class="num">05·03</div><h3>IAEA 与 Copenhagen Atomics 签署熔盐堆合作安排</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-03</span></div><p class="field f-detail"><span class="lbl">内容详述</span>双方签署为期三年的非约束性合作安排，涵盖 IAEA 培训、专家任务与非专有熔盐试验数据共享；该公司首台试验堆计划在瑞士 PSI 运行。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>熔盐堆材料腐蚀与辐照数据稀缺，数据共享有助于行业。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注 PSI 试验堆许可进展。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation" target="_blank" rel="noopener">https://world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation</a></p></article><article class="card" id="s5-4"><div class="num">05·04</div><h3>韩国进出口银行为斗山 SMR 专用工厂提供 7000 亿韩元融资</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-11-29（WNN 12-04 报道）</span></div><p class="field f-detail"><span class="lbl">内容详述</span>融资用于斗山在昌原建设小型模块堆设备生产厂。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>SMR 供应链产能建设进入实质投资阶段。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注订单来源（NuScale、X-energy 等）。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://world-nuclear-news.org/articles/doosan-enerbility-gets-funding-for-dedicated-smr-plant" target="_blank" rel="noopener">https://world-nuclear-news.org/articles/doosan-enerbility-gets-funding-for-dedicated-smr-plant</a></p></article><article class="card" id="s5-5"><div class="num">05·05</div><h3>enCore 在得州 Upper Spring Creek 启动地浸采铀</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-01</span></div><p class="field f-detail"><span class="lbl">内容详述</span>12 月 1 日在 PAA-1 井场开始注氧循环，标志开始提取铀；废水处置井批准仍待取得。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>美国本土铀供应链扩张。</p><p class="field f-trend"><span class="lbl">发展动向</span>处置井获批后将提升产量。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://world-nuclear-news.org/articles/operations-begin-at-texas-uranium-project" target="_blank" rel="noopener">https://world-nuclear-news.org/articles/operations-begin-at-texas-uranium-project</a></p></article><article class="card" id="s5-6"><div class="num">05·06</div><h3>约旦研究堆将建中子嬗变掺杂（NTD）设施，韩国首次出口该技术</h3><div class="tags"><span class="tag t-evt">事件</span><span class="tag t-date">2026-12-04</span></div><p class="field f-detail"><span class="lbl">内容详述</span>JAEC 与 KAERI、FNC Technology 签约，在 5 MWt 约旦研究与培训反应堆建设 NTD 设施。</p><p class="field f-why"><span class="lbl">值得关注的原因</span>研究堆的工业辐照应用扩展。</p><p class="field f-trend"><span class="lbl">发展动向</span>关注建设周期。</p><p class="field f-link"><span class="lbl">原文链接</span><a class="src-link" href="https://world-nuclear-news.org/new-nuclear" target="_blank" rel="noopener">https://world-nuclear-news.org/new-nuclear</a></p></article></section>
+<section class="block track" id="track"><div class="sec-head"><h2>持续跟踪</h2></div><div class="hl" style="border-left-color:var(--accent-slate)"><ul><li>扎波罗热核电站：主线路修复与柴油补给谈判</li><li>NRC：Schedule B 是否重新提出；AP1000 续期转入常规程序（原因待确认）</li><li>欧盟聚变战略的配套资金与监管框架</li><li>无铅柔性屏蔽片/织物的临床实测数据</li><li>本期 CBRNE、膜材料、核医学方向没有找到新的高质量内容，下期重点补查</li></ul></div></section>
+<div class="pager"><a class="prev" href="20261205.html"><small>上一期</small>2026年12月5日</a><a class="next" href="20261208.html"><small>下一期</small>2026年12月8日</a></div></main></div>
+<footer class="foot"><div class="container"><span class="ver">版本 v1.2.0 · 构建于 2026-12-30</span><span class="copy">© 2026 英纳能（北京）特种材料科技有限公司 版权所有</span></div></footer>
+<script>
+(function(){var b=document.querySelector('.progress>div');if(b)addEventListener('scroll',function(){var h=document.documentElement;b.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'});
+var fs=localStorage.getItem('nb-font')||'md';document.body.classList.add('font-'+fs);
+document.querySelectorAll('.seg-btn').forEach(function(x){if(x.dataset.f===fs)x.classList.add('active');x.onclick=function(){document.body.classList.remove('font-sm','font-md','font-lg');document.body.classList.add('font-'+x.dataset.f);localStorage.setItem('nb-font',x.dataset.f);document.querySelectorAll('.seg-btn').forEach(function(y){y.classList.toggle('active',y===x)})}});
+var links=[].slice.call(document.querySelectorAll('.toc a'));if(links.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('section.block').forEach(function(s){io.observe(s)})}})();
+</script>
+</body></html>
